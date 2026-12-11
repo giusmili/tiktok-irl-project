@@ -1,11 +1,13 @@
 <svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <clipPath id="face"><ellipse cx="256" cy="280" rx="150" ry="178"/></clipPath>
+    <clipPath id="L"><rect x="0" y="0" width="256" height="512"/></clipPath>
+    <clipPath id="R"><rect x="256" y="0" width="256" height="512"/></clipPath>
   </defs>
   <rect width="512" height="512" fill="#0A0A0A"/>
-  <ellipse cx="256" cy="280" rx="150" ry="178" fill="#FFFFFF"/>
-  <polygon clip-path="url(#face)" fill="#0A0A0A" points="0,0 512,0 512,170 330,175 200,215 90,265 0,265"/>
-  <circle cx="205" cy="295" r="20" fill="#0A0A0A"/>
-  <circle cx="307" cy="295" r="20" fill="#0A0A0A"/>
-  <path d="M207.3 368.8 A55 55 0 0 0 304.7 368.8" fill="none" stroke="#0A0A0A" stroke-width="18" stroke-linecap="round"/>
+  <ellipse cx="256" cy="256" rx="150" ry="190" fill="none" stroke="#FFFFFF" stroke-width="20"/>
+  <ellipse cx="256" cy="256" rx="150" ry="190" fill="#FFFFFF" clip-path="url(#L)"/>
+  <line x1="160" y1="232" x2="216" y2="232" stroke="#0A0A0A" stroke-width="20" stroke-linecap="round"/>
+  <line x1="296" y1="232" x2="352" y2="232" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round"/>
+  <line x1="216" y1="340" x2="296" y2="340" stroke="#0A0A0A" stroke-width="20" stroke-linecap="round" clip-path="url(#L)"/>
+  <line x1="216" y1="340" x2="296" y2="340" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" clip-path="url(#R)"/>
 </svg>
