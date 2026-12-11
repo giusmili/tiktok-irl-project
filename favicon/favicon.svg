@@ -1,8 +1,11 @@
 <svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-  <rect width="512" height="512" fill="#15140F"/>
-  <circle cx="256" cy="256" r="172" fill="none" stroke="#00788C" stroke-width="26"/>
-  <circle cx="256" cy="256" r="112" fill="none" stroke="#00788C" stroke-width="26"/>
-  <circle cx="256" cy="256" r="52" fill="#C41E44"/>
-  <path d="M78 434 L228 284" stroke="#C41E44" stroke-width="34" stroke-linecap="round"/>
-  <path d="M204 246 L292 224 L270 312 Z" fill="#C41E44"/>
+  <defs>
+    <clipPath id="face"><ellipse cx="256" cy="280" rx="150" ry="178"/></clipPath>
+  </defs>
+  <rect width="512" height="512" fill="#0A0A0A"/>
+  <ellipse cx="256" cy="280" rx="150" ry="178" fill="#FFFFFF"/>
+  <polygon clip-path="url(#face)" fill="#0A0A0A" points="0,0 512,0 512,170 330,175 200,215 90,265 0,265"/>
+  <circle cx="205" cy="295" r="20" fill="#0A0A0A"/>
+  <circle cx="307" cy="295" r="20" fill="#0A0A0A"/>
+  <path d="M207.3 368.8 A55 55 0 0 0 304.7 368.8" fill="none" stroke="#0A0A0A" stroke-width="18" stroke-linecap="round"/>
 </svg>
