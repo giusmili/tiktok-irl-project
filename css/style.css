@@ -10,7 +10,7 @@
   --accent1: #0A0A0A;
   --accent2: #0A0A0A;
   --dot-inactive: #8a8a86;
-  --font-display: 'Anton', 'Bebas Neue', Impact, sans-serif;
+  --font-display: 'Oswald', 'Anton', Impact, sans-serif;
   --font-body: 'Montserrat', system-ui, sans-serif;
   --pad-x: 6vw;
   --gap-lg: 18px;
@@ -131,7 +131,7 @@ body { font-family: var(--font-body); color: var(--text); background: var(--bg);
   display: flex;
   align-items: baseline;
   gap: 14px;
-  font-family: var(--font-display);
+  font-family: var(--font-display); font-weight: 300;
   font-size: 26px;
   letter-spacing: 0.02em;
   text-transform: uppercase;
@@ -208,7 +208,7 @@ section[data-section]::after { text-align: right; }
 }
 h1, h2 {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 300;
   text-transform: uppercase;
   letter-spacing: 0.005em;
   margin: 0;
@@ -253,11 +253,11 @@ h1, h2 {
   border: 0; border-radius: 0; padding: 0; background: #0A0A0A; color: #fff; position: relative;
   max-height: 74vh; overflow: hidden;
 }
-.stat-card .big { font-family: var(--font-display); font-size: clamp(50px,6vw,84px); line-height: 1; }
+.stat-card .big { font-family: var(--font-display); font-weight: 300; font-size: clamp(50px,6vw,84px); line-height: 1; }
 .stat-card .strategy-illustration { width: 100%; height: 74vh; object-fit: cover; display: block; filter: grayscale(1) contrast(1.1); }
 .stat-card .caption {
   position: absolute; left: 20px; bottom: 24px; margin: 0;
-  font-family: var(--font-display); font-size: 30px; letter-spacing: 0.02em; text-transform: uppercase; color: #fff;
+  font-family: var(--font-display); font-weight: 300; font-size: 30px; letter-spacing: 0.02em; text-transform: uppercase; color: #fff;
 }
 .stat-card .rule { position: absolute; left: 20px; bottom: 16px; width: 56px; height: 2px; background: #fff; margin: 0; }
 .stat-card::before {
@@ -292,8 +292,8 @@ h1, h2 {
 .obj-card {
   border: 0; border-top: 3px solid #0A0A0A; border-radius: 0; padding: 22px 4px 0; background: transparent;
 }
-.obj-card .n { font-family: var(--font-display); font-size: 64px; margin-bottom: 18px; line-height: 1; color: #0A0A0A !important; }
-.obj-card .title { font-family: var(--font-display); font-size: 26px; text-transform: uppercase; letter-spacing: 0.01em; margin-bottom: 12px; color: var(--text); font-weight: 400; }
+.obj-card .n { font-family: var(--font-display); font-weight: 300; font-size: 64px; margin-bottom: 18px; line-height: 1; color: #0A0A0A !important; }
+.obj-card .title { font-family: var(--font-display); font-size: 26px; text-transform: uppercase; letter-spacing: 0.01em; margin-bottom: 12px; color: var(--text); font-weight: 300; }
 .obj-card .body { font-size: 13.5px; line-height: 1.7; color: var(--muted); font-weight: 500; }
 
 /* 04 — Chiffres clés (style sommaire) */
@@ -306,7 +306,7 @@ h1, h2 {
 .chiffre-cell { background: transparent; padding: 28px 22px 10px 0; border-right: 1px solid var(--border); }
 .chiffre-cell + .chiffre-cell { padding-left: 22px; }
 .chiffre-cell:last-child { border-right: 0; }
-.chiffre-cell .n { font-family: var(--font-display); font-size: clamp(64px,8vw,128px); line-height: 0.95; color: var(--text); margin-bottom: 14px; }
+.chiffre-cell .n { font-family: var(--font-display); font-weight: 300; font-size: clamp(64px,8vw,128px); line-height: 0.95; color: var(--text); margin-bottom: 14px; }
 .chiffre-cell .label { font-size: 13px; line-height: 1.6; color: var(--muted); font-weight: 500; }
 
 /* 05 — Applications */
@@ -318,7 +318,7 @@ h1, h2 {
 .partner-card { border: 0; border-radius: 0; padding: 30px; }
 .partner-card.spotify { background: #0A0A0A; color: #fff; }
 .partner-card.huda { background: var(--panel); color: var(--text); border: 1px solid var(--text); }
-.partner-card .name { font-family: var(--font-display); font-size: 44px; text-transform: uppercase; margin-bottom: 10px; line-height: 1; }
+.partner-card .name { font-family: var(--font-display); font-weight: 300; font-size: 44px; text-transform: uppercase; margin-bottom: 10px; line-height: 1; }
 .partner-card .desc { font-size: 13px; line-height: 1.6; opacity: 0.8; font-weight: 500; }
 .past-brands { display: flex; gap: var(--gap-md); flex-wrap: wrap; }
 .past-brand {
@@ -372,7 +372,7 @@ h1, h2 {
 .video-thumb.is-playing .play-badge { display: none; }
 .video-card .video-info { padding: 16px 18px 18px; }
 .video-card .video-brand { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: rgba(255,255,255,0.6); margin-bottom: 6px; }
-.video-card .video-subject { font-family: var(--font-display); font-size: 24px; text-transform: uppercase; color: #fff; line-height: 1.1; margin-bottom: 12px; }
+.video-card .video-subject { font-family: var(--font-display); font-weight: 300; font-size: 24px; text-transform: uppercase; color: #fff; line-height: 1.1; margin-bottom: 12px; }
 .video-card .video-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .video-card .video-tags .badge { padding: 5px 10px; font-size: 10px; color: #fff; border-color: rgba(255,255,255,0.35); }
 
@@ -388,7 +388,7 @@ h1, h2 {
 .faq-item { border-top: 1px solid var(--border); }
 .faq-q { padding: 24px 4px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; gap: 24px; -webkit-tap-highlight-color: transparent; }
 .faq-q .text { font-size: 15px; font-weight: 700; color: var(--text); text-transform: uppercase; letter-spacing: 0.04em; }
-.faq-q .mark { font-family: var(--font-display); font-size: 22px; color: var(--muted-dim); flex-shrink: 0; transition: transform 0.3s ease; }
+.faq-q .mark { font-family: var(--font-display); font-weight: 300; font-size: 22px; color: var(--muted-dim); flex-shrink: 0; transition: transform 0.3s ease; }
 .faq-item.open .mark { transform: rotate(45deg); color: var(--text); }
 .faq-a-wrap { max-height: 0; overflow: hidden; transition: max-height 0.4s cubic-bezier(.16,1,.3,1); }
 .faq-item.open .faq-a-wrap { max-height: 200px; }
@@ -401,7 +401,7 @@ h1, h2 {
   border: 0; border-left: 3px solid #fff; border-radius: 0; padding: 6px 0 6px 28px; background: transparent;
   display: flex; flex-direction: column; justify-content: center; gap: 22px; text-align: left;
 }
-.contact-card .name { font-family: var(--font-display); font-size: 34px; text-transform: uppercase; letter-spacing: 0.01em; color: var(--text); font-weight: 400; }
+.contact-card .name { font-family: var(--font-display); font-size: 34px; text-transform: uppercase; letter-spacing: 0.01em; color: var(--text); font-weight: 300; }
 .contact-card .role { font-size: 11.5px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted-dim); margin: 4px 0 18px; font-weight: 600; }
 .contact-card .line { font-size: 15px; color: var(--muted); display: flex; justify-content: flex-start; }
 .mail-link {
