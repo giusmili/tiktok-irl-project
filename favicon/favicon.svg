@@ -1,13 +1,7 @@
 <svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <clipPath id="L"><rect x="0" y="0" width="256" height="512"/></clipPath>
-    <clipPath id="R"><rect x="256" y="0" width="256" height="512"/></clipPath>
-  </defs>
   <rect width="512" height="512" fill="#0A0A0A"/>
-  <ellipse cx="256" cy="256" rx="150" ry="190" fill="none" stroke="#FFFFFF" stroke-width="20"/>
-  <ellipse cx="256" cy="256" rx="150" ry="190" fill="#FFFFFF" clip-path="url(#L)"/>
-  <line x1="160" y1="232" x2="216" y2="232" stroke="#0A0A0A" stroke-width="20" stroke-linecap="round"/>
-  <line x1="296" y1="232" x2="352" y2="232" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round"/>
-  <line x1="216" y1="340" x2="296" y2="340" stroke="#0A0A0A" stroke-width="20" stroke-linecap="round" clip-path="url(#L)"/>
-  <line x1="216" y1="340" x2="296" y2="340" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" clip-path="url(#R)"/>
+  <circle cx="138" cy="142" r="62" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="14"/>
+  <path fill="#FFFFFF" stroke="#0A0A0A" stroke-width="14" d="M170 520 L184 432 C146 400 108 342 108 262 C108 142 198 72 298 74 C378 78 420 138 412 206 C410 226 414 240 424 256 L450 300 C454 310 446 318 428 320 C430 330 434 338 428 346 C422 350 420 354 426 360 C430 368 426 376 414 380 C420 398 416 420 394 428 C370 434 346 430 336 444 L340 520 Z"/>
+  <path fill="none" stroke="#0A0A0A" stroke-width="14" stroke-linecap="round" d="M404 160 C330 150 262 196 240 280 C232 312 214 338 186 350"/>
+  <path fill="none" stroke="#0A0A0A" stroke-width="12" stroke-linecap="round" d="M368 246 C380 254 392 254 402 248"/>
 </svg>
