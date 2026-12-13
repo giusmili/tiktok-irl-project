@@ -1,6 +1,6 @@
 # Portfolio Creative Strategist
 
-Portfolio de Giulia Militello, Creative Strategist : bio, objectifs, chiffres clés, applications IZZ et Dygest, brief créatif et campagne L'Oréal, vidéos et collaborations UGC, influence, galerie VAN DUTCH x HIMSXII, recommandation, contact.
+Portfolio de Giulia Militello, Creative Strategist : bio, objectifs, chiffres clés, applications IZZ et Dygest, brief créatif et campagne L'Oréal, vidéos et collaborations UGC, influence, projets VAN DUTCH x HIMSXII, IS THIS ANNA (DJ) et RELEASE PARTY, recommandation, contact.
 
 Projet réalisé dans le cadre de mes études (ESG LUXE). Page unique en défilement (scroll snap), avec menu de navigation, indicateur de progression et animations d'apparition au scroll.
 
