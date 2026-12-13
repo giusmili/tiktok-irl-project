@@ -166,6 +166,13 @@
     });
   }
 
+  // Précharge en arrière-plan les images différées, une fois la page affichée
+  window.addEventListener('load', () => {
+    document.querySelectorAll('img[loading="lazy"]').forEach((img) => {
+      new Image().src = img.src;
+    });
+  });
+
   const footerYear = document.getElementById('footerYear');
   if (footerYear) footerYear.textContent = new Date().getFullYear();
 })();
